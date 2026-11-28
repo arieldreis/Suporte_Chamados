@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <main class="container py-4">
+        <h1>Chamados de suporte</h1>
+        <form id="formulario" class="row g-3">
+            <div class="col-12 col-md-6">
+                <label for="titulo" class="form-label">Título</label>
+                <input id="titulo" class="form-control" required maxlength="100">
+            </div>
+            <div class="col-12 col-md-3">
+                <label for="setor" class="form-label">Setor</label>
+                <input id="setor" class="form-control" required maxlength="60">
+            </div>
+            <div class="col-12 col-md-3"> <label for="prioridade" class="form-label">Prioridade</label>
+                <select id="prioridade" class="form-select" required>
+                    <option value="">Selecione</option>
+                    <option value="baixa">Baixa</option>
+                    <option value="media">Média</option>
+                    <option value="alta">Alta</option>
+                </select>
+            </div>
+            <div class="col-12">
+                <button class="btn btn-primary" id="salvar">Cadastrar</button>
+                <button class="btn btn-secondary" id="cancelar" type="button" hidden>Cancelar edição
+                </button>
+            </div>
+        </form>
+        <p id="mensagem" class="mt-3" role="status"></p>
+        <div class="table-responsive mt-3">
+            <table class="table table-striped">
+                <caption>Chamados cadastrados</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Título</th>
+                        <th scope="col">Setor</th>
+                        <th scope="col">Prioridade</th>
+                        <th scope="col">Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="lista"></tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>
