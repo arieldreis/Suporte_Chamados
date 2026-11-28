@@ -9,7 +9,7 @@ const app = express();
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-dotenv.config({ path: fileURLToPath(new URL('../Suporte_Chamados/.env', import.meta.url))});
+dotenv.config({ path: fileURLToPath(new URL('../Suporte_Chamados/.env.example', import.meta.url))});
 
 const banco = mysql.createPool({
     host: process.env.DB_HOST,
