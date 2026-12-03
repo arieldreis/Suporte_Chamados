@@ -4,7 +4,7 @@ Sistema web de gerenciamento e suporte técnico para registro, listagem, ediçã
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * **Front-end:** HTML5, CSS3, Bootstrap 5.3 e JavaScript (ES6+ com `fetch` API)
 * **Back-end:** Node.js e Express
@@ -13,7 +13,7 @@ Sistema web de gerenciamento e suporte técnico para registro, listagem, ediçã
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 Abaixo está a organização dos diretórios e arquivos que compõem a aplicação:
 
@@ -32,7 +32,7 @@ chamados-web/
 
 ---
 
-## 🚀 Como Iniciar e Configurar o Projeto
+## Como Iniciar e Configurar o Projeto
 
 Siga os passos abaixo para configurar o ambiente e executar a aplicação em sua máquina local:
 
