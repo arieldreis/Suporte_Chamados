@@ -95,7 +95,7 @@ http://localhost:3000
 
 ---
 
-## 🔌 Endpoints da API REST
+##  Endpoints da API REST
 
 | Método | Rota | Descrição |
 | :--- | :--- | :--- |
